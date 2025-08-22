@@ -1,0 +1,23 @@
+{
+  "name": "ges",
+  "version": "1.0.0",
+  "description": "Prueba tecnica",
+  "main": "index.js",
+  "scripts": {
+    "dev:build": "npx tsc",
+    "dev:watch": "npx tsc --watch",
+    "dev:serve": "npx nodemon ./dist/app.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.18.0"
+  }
+}

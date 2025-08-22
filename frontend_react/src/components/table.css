@@ -1,0 +1,20 @@
+.center {
+    margin-top: 3rem;
+    display: flex;
+    justify-content: center;
+}
+table {
+    border-collapse: collapse;
+    width: 80%;
+    margin: 20px 0;
+}
+thead {
+    background-color: #4cafac;
+}
+th, td {
+    text-align: left;
+}
+tbody tr:hover {
+    background-color: #ddd;
+    cursor: pointer;
+}

@@ -1,0 +1,17 @@
+.container {
+    width: 95%;
+    display: flex;
+    justify-content: space-between;
+}
+.link {
+    background: darkseagreen;
+    padding: 2rem;
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: white;
+}
+
+.link:hover {
+    background: lightskyblue;
+    color: black;
+}
